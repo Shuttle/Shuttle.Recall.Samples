@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Orders.Summary.Server": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CONFIGURATION_FOLDER": "."
+      }
+    }
+  }
+}

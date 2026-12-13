@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The read model that each projection writes its result to, and that the web-api queries. -->
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.7" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.16" />
+    <PackageReference Include="Shuttle.Contract" Version="21.0.1" />
+    <!-- Microsoft.Data.SqlClient depends on a vulnerable version; pinned as in Shuttle.Recall.SqlServer.Storage. -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
+  </ItemGroup>
+
+</Project>

@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Solution Items/">
+    <File Path="Orders.slnLaunch" />
     <File Path="README.md" />
   </Folder>
   <Project Path="Orders.Client/Orders.Client.csproj" Id="5eec4463-b600-4559-9149-b6caa27276f9" />

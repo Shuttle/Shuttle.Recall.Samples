@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Orders.Risk.Server": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CONFIGURATION_FOLDER": "."
+      }
+    }
+  }
+}

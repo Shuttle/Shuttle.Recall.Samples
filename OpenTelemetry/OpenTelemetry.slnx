@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="docker-compose.yml" />
+    <File Path="OpenTelemetry.slnLaunch" />
+    <File Path="README.md" />
+    <File Path="run.ps1" />
+  </Folder>
+  <Folder Name="/Servers/">
+    <Project Path="Orders.Fulfilment.Server/Orders.Fulfilment.Server.csproj" />
+    <Project Path="Orders.Risk.Server/Orders.Risk.Server.csproj" />
+    <Project Path="Orders.Summary.Server/Orders.Summary.Server.csproj" />
+  </Folder>
+  <Project Path="Orders/Orders.csproj" />
+  <Project Path="Orders.Data/Orders.Data.csproj" />
+  <Project Path="Orders.Hosting/Orders.Hosting.csproj" />
+  <Project Path="Orders.WebApi.Contracts/Orders.WebApi.Contracts.csproj" />
+  <Project Path="Orders.WebApi/Orders.WebApi.csproj" />
+</Solution>

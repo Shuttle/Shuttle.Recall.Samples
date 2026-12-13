@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Orders (client + server)",
+    "Projects": [
+      {
+        "Path": "Orders.Client\\Orders.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Orders.Server\\Orders.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

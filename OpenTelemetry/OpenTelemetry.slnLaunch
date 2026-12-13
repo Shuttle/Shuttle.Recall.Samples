@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "Orders (web-api + servers)",
+    "Projects": [
+      {
+        "Path": "Orders.WebApi\\Orders.WebApi.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      },
+      {
+        "Path": "Orders.Summary.Server\\Orders.Summary.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "Orders.Summary.Server"
+      },
+      {
+        "Path": "Orders.Risk.Server\\Orders.Risk.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "Orders.Risk.Server"
+      },
+      {
+        "Path": "Orders.Fulfilment.Server\\Orders.Fulfilment.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "Orders.Fulfilment.Server"
+      }
+    ]
+  }
+]

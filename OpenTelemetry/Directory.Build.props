@@ -1,0 +1,16 @@
+<Project>
+
+  <!--
+    Shared build settings for every project in the OpenTelemetry sample.  The projects share one UserSecretsId so that a
+    single `dotnet user-secrets set` provides the `Recall` connection string to the web-api and every server.
+  -->
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <UserSecretsId>shuttle-recall-opentelemetry-sample</UserSecretsId>
+  </PropertyGroup>
+
+</Project>

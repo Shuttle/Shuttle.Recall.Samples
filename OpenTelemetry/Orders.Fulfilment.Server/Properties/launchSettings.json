@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Orders.Fulfilment.Server": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "CONFIGURATION_FOLDER": "."
+      }
+    }
+  }
+}

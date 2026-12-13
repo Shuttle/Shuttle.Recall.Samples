@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The event-sourced `Order` aggregate and its events. -->
+
+  <ItemGroup>
+    <PackageReference Include="Shuttle.Contract" Version="21.0.1" />
+  </ItemGroup>
+
+</Project>
